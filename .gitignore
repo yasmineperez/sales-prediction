@@ -1,0 +1,19 @@
+ # Archivos de datos pesados
+*.csv
+*.json
+*.parquet
+data/
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Python (archivos temporales)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Carpetas de VS Code o Sistema
+.vscode/
+.DS_Store
